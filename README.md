@@ -176,10 +176,6 @@ This project is a simplified educational model. Its main limitations include:
 
 A stochastic or agent-based model could incorporate individual variation, geographic structure, and changing interventions more realistically.
 
-## License
-
-No license is currently specified for this repository. Add a license before the project is reused in commercial or research work.
-
 ## Author
 
 **Aloysius Mwalongo**
